@@ -1,0 +1,36 @@
+body{
+
+
+
+height: 100vh;
+
+    
+
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+
+
+
+
+}
+
+.d1{
+
+
+    height: 400px;
+
+    width: 400px;
+
+
+    background-color: aquamarine;
+
+
+    overflow: scroll;
+}
+
+
